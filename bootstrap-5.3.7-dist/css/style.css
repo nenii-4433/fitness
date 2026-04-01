@@ -1,0 +1,9 @@
+.container {
+  border: 10px solid green;
+  color: green;
+  background-color: aqua;
+  border-radius: 15px;
+  margin-top: 106px;
+  font-weight: bolder;
+  color: brown;
+}
